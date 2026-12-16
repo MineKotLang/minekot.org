@@ -9,7 +9,7 @@ import github from '../config/github.json'
 
 type ContributorsStatus = 'loading' | 'ready' | 'error'
 
-const ME_LOGIN = 'harmfulladvocado'
+const ME_LOGIN = 'HarmfulAvocado'
 
 const contributorsConfig = communityData.contributors
 

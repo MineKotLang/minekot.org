@@ -98,8 +98,8 @@ test('Footer renders project, community, and resource links', () => {
   expect(discordLink.closest('a')?.getAttribute('target')).toBe('_blank')
   expect(discordLink.closest('a')?.getAttribute('rel')).toBe('noreferrer')
 
-  const creditLink = screen.getByText('harmfulladvocado')
-  expect(creditLink.getAttribute('href')).toBe('https://github.com/harmfulladvocado')
+  const creditLink = screen.getByText('HarmfulAvocado')
+  expect(creditLink.getAttribute('href')).toBe('https://github.com/HarmfulAvocado')
   expect(creditLink.getAttribute('target')).toBe('_blank')
 
   const secondCreditLink = screen.getByText('GuavaDealer')
