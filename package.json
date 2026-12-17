@@ -40,7 +40,7 @@
   },
   "overrides": {
     "resp-modifier": {
-      "minimatch": "^5.1.8"
+      "minimatch": "^6.2.2"
     }
   }
 }
